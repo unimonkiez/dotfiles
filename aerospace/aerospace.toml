@@ -1,4 +1,4 @@
-# Start AeroSpace at login 
+# Start AeroSpace at login
 start-at-login = true
 
 # Normalization settings
@@ -111,8 +111,8 @@ alt-ctrl-shift-k = ['join-with up', 'mode main']
 alt-ctrl-shift-l = ['join-with right', 'mode main']
 
 # Window detection rules
-[[on-window-detected]]
-if.app-id="com.mitchellh.ghostty"
-run= [
-  "layout floating",
-]
+#[[on-window-detected]]
+#if.app-id="com.mitchellh.ghostty"
+#run= [
+#  "layout floating",
+#]
