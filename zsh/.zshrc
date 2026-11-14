@@ -45,7 +45,6 @@ fpath=($HOMEBREW_PREFIX/share/zsh/site-functions $fpath)
 autoload -U compinit
 compinit
 
-
 autoload -Uz add-zsh-hook
 function _zellij_set_pane_title() {
     print -Pn "\e]2;%~\a"
@@ -63,3 +62,8 @@ add-zsh-hook precmd _zellij_set_pane_title
 add-zsh-hook preexec _zellij_set_cmd_title
 
 alias ll='ls -lhGa'
+alias v='nvim'
+alias claude="claude --model claude-opus-5-5"
+alias c="claude"
+
+[[ -f ~/.config/zsh/.zshrc.local ]] && source ~/.config/zsh/.zshrc.local
