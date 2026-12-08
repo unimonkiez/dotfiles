@@ -1,7 +1,8 @@
-agent/mcp.json
-agent/mcp-oauth/
-agent/auth.json
-agent/bin/
-agent/cache/
-agent/mcp-cache.json
-agent/sessions/
+/*
+!/.gitignore
+!/agent/
+/agent/*
+!/agent/AGENTS.md
+!/agent/settings.json
+!/agent/mcp-handshake.js
+!/agent/mcp_template.json
