@@ -18,3 +18,7 @@ link:
 	ln -sfv $(CURDIR)/claude/claude_desktop_config.json ~/Library/Application\ Support/Claude/claude_desktop_config.json
 	ln -sfv $(CURDIR)/pi ~/.pi
 	ln -sfv $(CURDIR)/claude ~/.claude
+	mkdir -p ~/.orca
+	ln -sfv $(CURDIR)/orca/keybindings.json ~/.orca/keybindings.json
+	mkdir -p ~/.local/bin
+	ln -sfv $(CURDIR)/zellij/scripts/scrollback-nvim.sh ~/.local/bin/zellij-scrollback-nvim

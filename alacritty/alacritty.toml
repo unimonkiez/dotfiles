@@ -82,6 +82,11 @@ key = "E"
 mods = "Super"
 
 [[keyboard.bindings]]
+chars = "\u001B[114;9u"
+key = "R"
+mods = "Super"
+
+[[keyboard.bindings]]
 chars = "\u001B[49;9u"
 key = "1"
 mods = "Super"
@@ -195,6 +200,7 @@ mods = "Alt"
 blur = true
 decorations = "Buttonless"
 opacity = 0.88
+option_as_alt = "Both"
 
 [window.padding]
 x = 14

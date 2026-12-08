@@ -3,7 +3,7 @@ keybinds clear-defaults=true {
         bind "Ctrl q" { Quit; }
 
         // Ghostty-style Super (Cmd) keybindings — no prefix, no mode switch needed
-        bind "Super t" { NewTab; SwitchToMode "Normal"; }
+        bind "Super t" { NewTab { layout "main"; }; SwitchToMode "Normal"; }
         bind "Super w" { CloseFocus; SwitchToMode "Normal"; }
         bind "Super Alt Left"  { GoToPreviousTab; SwitchToMode "Normal"; }
         bind "Super Alt Right" { GoToNextTab; SwitchToMode "Normal"; }
@@ -22,6 +22,7 @@ keybinds clear-defaults=true {
         bind "Ctrl Shift Pageup"   { MoveTab "Left"; }
         bind "Ctrl Shift Pagedown" { MoveTab "Right"; }
         bind "Super Shift c" { EditScrollback; }
+        bind "Super r" { SwitchToMode "RenameTab"; TabNameInput 0; }
         bind "Super 1" { GoToTab 1; SwitchToMode "Normal"; }
         bind "Super 2" { GoToTab 2; SwitchToMode "Normal"; }
         bind "Super 3" { GoToTab 3; SwitchToMode "Normal"; }
@@ -31,6 +32,10 @@ keybinds clear-defaults=true {
         bind "Super 7" { GoToTab 7; SwitchToMode "Normal"; }
         bind "Super 8" { GoToTab 8; SwitchToMode "Normal"; }
         bind "Super 9" { GoToTab 9; SwitchToMode "Normal"; }
+    }
+    renametab {
+        bind "Enter" { SwitchToMode "Normal"; }
+        bind "Esc" { UndoRenameTab; SwitchToMode "Normal"; }
     }
 }
 
@@ -56,6 +61,7 @@ load_plugins {
 }
 
 pane_frames true
+pane_frame_style "full"
 
 themes {
     catppuccin-mocha {
@@ -75,11 +81,12 @@ themes {
 
 theme "catppuccin-mocha"
 
-layout_dir "/Users/yuvalsaraf/.config/zellij/layouts"
 default_layout "main"
 
-scrollback_editor "nvim"
+scrollback_editor "zellij-scrollback-nvim"
 
 web_client {
     font "monospace"
 }
+
+show_startup_tips false

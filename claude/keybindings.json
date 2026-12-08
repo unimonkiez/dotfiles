@@ -212,6 +212,15 @@
         "space": "plugin:toggle",
         "i": "plugin:install"
       }
+    },
+    {
+      "context": "AbovePrompt",
+      "bindings": {
+        "j": "abovePrompt:next",
+        "k": "abovePrompt:previous",
+        "l": "abovePrompt:next",
+        "h": "abovePrompt:previous"
+      }
     }
   ]
 }

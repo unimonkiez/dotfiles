@@ -6,3 +6,6 @@
 !skills/
 !skills/**
 skills/nvinfo-cli
+!hooks/
+!hooks/**
+skills/*

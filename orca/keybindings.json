@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "keybindings": {},
+  "platforms": {
+    "darwin": {
+      "worktree.history.back": null,
+      "worktree.history.forward": null,
+      "botItem.previous": [],
+      "botItem.next": [],
+      "worktree.navigateUp": [
+        "Mod+Alt+ArrowUp",
+        "Mod+Shift+ArrowUp"
+      ],
+      "worktree.navigateDown": [
+        "Mod+Alt+ArrowDown",
+        "Mod+Shift+ArrowDown"
+      ],
+      "tab.nextSameType": [],
+      "tab.previousSameType": [],
+      "tab.previousRecent": [],
+      "tab.nextTerminal": [],
+      "tab.previousTerminal": [],
+      "tab.selectByIndex": [
+        "Mod+1"
+      ],
+      "tab.nextAllTypes": [
+        "Mod+Alt+ArrowRight"
+      ],
+      "tab.previousAllTypes": [
+        "Mod+Alt+ArrowLeft"
+      ]
+    },
+    "linux": {},
+    "win32": {}
+  }
+}

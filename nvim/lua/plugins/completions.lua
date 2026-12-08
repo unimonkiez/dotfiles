@@ -11,6 +11,7 @@ return {
   },
   {
     "hrsh7th/nvim-cmp",
+    event = "InsertEnter",
     version = false,
     config = function()
       local cmp = require("cmp")

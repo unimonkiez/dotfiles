@@ -35,9 +35,10 @@ outer.right =      6
 # Main mode bindings
 [mode.main.binding]
 # Launch applications
-alt-shift-enter = 'exec-and-forget open -na ghostty'
+alt-shift-enter = 'exec-and-forget ~/.config/aerospace/scripts/terminal.sh'
 alt-shift-b = 'exec-and-forget open -a "Firefox"'
-alt-shift-f = 'exec-and-forget open -a Finder'
+alt-shift-f = 'layout floating tiling'
+alt-shift-slash = 'exec-and-forget ~/.config/aerospace/scripts/pi-float.sh'
 
 # Window management
 alt-q = "close"
@@ -116,3 +117,8 @@ alt-ctrl-shift-l = ['join-with right', 'mode main']
 #run= [
 #  "layout floating",
 #]
+
+[[on-window-detected]]
+if.app-id = 'org.alacritty'
+if.window-title-regex-substring = 'pi-float'
+run = 'layout floating'

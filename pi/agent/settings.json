@@ -1,10 +1,42 @@
 {
-  "lastChangelogVersion": "0.66.1",
+  "lastChangelogVersion": "1.6.0",
   "packages": [
-    "npm:pi-mcp-adapter"
+    {
+      "source": "git:github.com/HazAT/pi-interactive-subagents",
+      "extensions": [
+        "-pi-extension/subagents/index.ts"
+      ]
+    },
+    {
+      "source": "git:github.com/pasky/chrome-cdp-skill@v1.0.1",
+      "skills": [
+        "+skills/chrome-cdp/SKILL.md"
+      ]
+    },
+    {
+      "source": "npm:pi-mcp-adapter",
+      "extensions": [
+        "+index.ts"
+      ]
+    },
+    {
+      "source": "git:github.com/mikeyobrien/pi-gemini-search",
+      "extensions": [
+        "-extensions/gemini-search/index.ts"
+      ]
+    }
   ],
   "defaultProvider": "github-copilot",
   "defaultModel": "claude-sonnet-4.6",
   "defaultThinkingLevel": "high",
-  "hideThinkingBlock": true
+  "hideThinkingBlock": true,
+  "theme": "dark",
+  "extensions": [
+    "-builtin:llama.cpp",
+    "+builtin:codemode",
+    "-builtin:mcp"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1"
+  }
 }

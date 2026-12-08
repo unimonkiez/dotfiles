@@ -22,3 +22,6 @@
 
 [mergetool "vscode"]
   cmd = code --wait $MERGED
+
+[include]
+  path = ~/.config/git/.gitconfig.local

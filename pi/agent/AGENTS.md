@@ -1,4 +1,4 @@
-# Refined Cursor AI Rules
+# Refined Coding Rules
 
 1. General Principles
 - Always read files before writing to them in case user changes were made between operations. If changes are detected, analyze them carefully, preserve user changes, mention them explicitly, and consider them for subsequent operations.
